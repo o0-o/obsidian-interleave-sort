@@ -1,0 +1,9 @@
+{
+	"id": "interleave-sort",
+	"name": "Interleave Sort",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Sort files and folders together alphabetically instead of folders always on top.",
+	"author": "o0-o",
+	"isDesktopOnly": false
+}
